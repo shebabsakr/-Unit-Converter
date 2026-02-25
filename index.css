@@ -1,0 +1,129 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    background-color: #0F1021;
+}
+
+main {
+    width: 550px;
+    height: 729px;
+    background-color: #F4F4F4;
+    margin: 50px auto;
+    border-radius: 10px;
+    overflow: hidden;
+}
+
+.bander {
+    width: 550px;
+    height: 285px;
+    background-color: #6943FF;
+    margin: auto;
+}
+
+div h1 {
+    color: #ffffff;
+    font-size: 28px;
+    line-height: 38px;
+    font-weight: extra-bold;
+    letter-spacing: -3%;
+    text-align: center;
+    font-family: 'Inter';
+    transform: translateY(30px);
+    background-color: #6943FF;
+    height: 38px;
+}
+
+input {
+    width: 117px;
+    height: 83px;
+    border-radius: 8px;
+    border: 2px solid #B295FF;
+    background-color: transparent;
+    text-decoration: none;
+    margin-left: 217px;
+    margin-top: calc(101px - 38px);
+    font-size: 58px;
+    text-align: center;
+    font-size: 58px;
+    font-weight: 900;
+    text-align: center;
+    color: #FFFFFF;
+    font-family:  'Inter';
+}
+
+main div {
+    width: 550px;
+    height: 83px;
+    background-color: #6943FF;
+}
+
+main div h3 {
+    width: 550px;
+    background-color: #6943FF;
+    height: 0px;
+}
+
+input::-webkit-outer-spin-button,
+input::-webkit-inner-spin-button {
+    /* display: none; <- Crashes Chrome on hover */
+    -webkit-appearance: none;
+    margin: 0; /* <-- Apparently some margin are still there even though it's hidden */
+}
+input[type=number] {
+    -moz-appearance: textfield; /* Firefox */
+}
+
+div h3 {
+    transform: translateY(-75px);
+}
+
+button {
+    color: #3D3D3D;
+    background-color: #FFFFFF;
+    width: 117px;
+    height: 42px;
+    border-radius: 8px;
+    border: none;
+    font-size: 18px;
+    font-weight: 600;
+    font-family: 'Inter';
+    text-align: center;
+    margin-left: 217px;
+    margin-top: 25px;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: #E0E0E0;
+}
+
+.result-length, .result-volume, .result-mass {
+    width: 500px;
+    height: 108.57px;
+    background-color: white;
+    margin: 30px auto;
+    border-radius: 10px;
+    transform: translateY(160px);
+}
+
+.result-length h2, .result-volume h2, .result-mass h2 {
+    background-color: white;
+    color: #5A537B;
+    font-size: 20px;
+    font-weight: 600;
+    font-family: 'Inter';
+    text-align: center;
+    padding-top: 30px;
+}
+
+p {
+    color: black;
+    font-size: 16px;
+    font-weight: 400;
+    font-family: 'Inter';
+    text-align: center;
+    margin-top: 10px;
+    background-color: white;
+}
+

@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Unit Converter</title>
+    <link rel="stylesheet" href="index.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+
+</head>
+<body>
+    <main>
+        <div class="bander">
+            <h1>Metric/Imperial Unit Conversion</h1>
+            <div class="input">
+                <input id="input-value" type="number"/>
+                <h3 id="value"></h3>
+                <button id="convert-btn">Convert</button>
+            </div>
+
+            <div class="result-length">
+                <h2>Length (Meters/Feet)</h2>
+                <p id="length-result"></p>
+            </div>
+            <div class="result-volume">
+                <h2>Volume (Liters/Gallons)</h2>
+                <p id="volume-result"></p>
+            </div>
+            <div class="result-mass">
+                <h2>Mass (Kilograms/Pounds)</h2>
+                <p id="mass-result"></p>
+        </div>
+        <script src="index.js"></script>
+    </main>
+</body>
+</html>
